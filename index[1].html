@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AR Drawing App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="app">
+
+    <video id="camera" autoplay playsinline muted></video>
+
+    <div id="imageLayer">
+      <img id="traceImage" src="" alt="Tracing Image" />
+    </div>
+
+    <div class="topBar">
+      <h2>AR Drawing App</h2>
+      <button id="fullscreenBtn">Fullscreen</button>
+    </div>
+
+    <div class="controlPanel">
+
+      <label class="uploadButton">
+        Upload Picture
+        <input type="file" id="imageUpload" accept="image/*" />
+      </label>
+
+      <div class="control">
+        <label>Opacity</label>
+        <input type="range" id="opacitySlider" min="0.1" max="1" step="0.05" value="0.5" />
+      </div>
+
+      <div class="control">
+        <label>Size</label>
+        <input type="range" id="sizeSlider" min="0.2" max="3" step="0.05" value="1" />
+      </div>
+
+      <div class="control">
+        <label>Rotate</label>
+        <input type="range" id="rotateSlider" min="-180" max="180" step="1" value="0" />
+      </div>
+
+      <div class="buttons">
+        <button id="lockBtn">Lock Image</button>
+        <button id="resetBtn">Reset</button>
+        <button id="switchCameraBtn">Switch Camera</button>
+      </div>
+
+      <p class="hint">
+        Upload any picture, make it transparent, place your phone above paper, and trace.
+      </p>
+
+    </div>
+
+    <div id="message">Please allow camera access.</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
